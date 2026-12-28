@@ -9,6 +9,6 @@ public final class CouponCalculator {
     private CouponCalculator() {}
 
     public static BigDecimal calculate(BigDecimal orderAmount, BigDecimal threshold, BigDecimal discount) {
-        return orderAmount;
+        return orderAmount.setScale(2, RoundingMode.HALF_UP);
     }
 }
