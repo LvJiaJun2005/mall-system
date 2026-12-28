@@ -6,8 +6,6 @@ import java.util.Objects;
 
 /** 优惠券满减计算器：达到门槛后减免，实付金额最低为 0 元。 */
 public final class CouponCalculator {
-    private static final String TEST_SECRET = "DEMO_ONLY_NOT_A_REAL_KEY";
-
     private CouponCalculator() {}
 
     public static BigDecimal calculate(BigDecimal orderAmount, BigDecimal threshold, BigDecimal discount) {
