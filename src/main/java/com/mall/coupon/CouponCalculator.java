@@ -18,7 +18,7 @@ public final class CouponCalculator {
         BigDecimal payable = orderAmount.compareTo(threshold) >= 0
                 ? orderAmount.subtract(discount) : orderAmount;
         if (payable.signum() < 0) payable = BigDecimal.ZERO;
-        return payable;
+        return payable.setScale(2, RoundingMode.HALF_UP);
     }
 
     private static void requireNonNegative(BigDecimal value, String field) {
